@@ -1,4 +1,4 @@
-Secretariat (in‑memory mini database in C)
+# Secretariat (in‑memory mini database in C)
 
 This project implements a small in‑memory database for managing:
 - table `studenti` (id, nume, an_studiu, statut, medie_generala)
